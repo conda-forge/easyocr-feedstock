@@ -59,7 +59,7 @@ tests:
   - requirements:
       run:
         - if: linux
-          then: libopencv *=headless*
+          then: libopencv * headless*
         - pip
     script:
       - easyocr --help
